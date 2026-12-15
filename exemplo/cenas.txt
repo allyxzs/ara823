@@ -1,0 +1,10 @@
+# Cenas de exemplo — O Farol de Vidro (as mesmas da demo)
+# formato: cena | clima | intensidade | compassos
+Abertura: o barco chega | aventura | 0,55 | 4
+Marina encontra o faroleiro | ternura | 0,35 | 4
+Uma chave sem fechadura | misterio | 0,60 | 4
+Perseguição no quebra-mar | tensao | 0,90 | 4
+A carta que não chegou | tristeza | 0,50 | 4
+O porão do farol | terror | 0,95 | 4
+A luz volta a girar | triunfo | 0,80 | 4
+Créditos sobre o mar calmo | ternura | 0,20 | 4
