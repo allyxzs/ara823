@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#141021"/>
+<path d="M 1 0 q 29 34 58 0 z" fill="#7a1626"/>
+<path d="M 59 0 q 29 34 58 0 z" fill="#7a1626"/>
+<path d="M 117 0 q 29 34 58 0 z" fill="#7a1626"/>
+<path d="M 175 0 q 29 34 58 0 z" fill="#7a1626"/>
+<path d="M 233 0 q 29 34 58 0 z" fill="#7a1626"/>
+<path d="M 291 0 q 29 34 58 0 z" fill="#7a1626"/>
+<path d="M 349 0 q 29 34 58 0 z" fill="#7a1626"/>
+<path d="M 407 0 q 29 34 58 0 z" fill="#7a1626"/>
+<path d="M 465 0 q 29 34 58 0 z" fill="#7a1626"/>
+<path d="M 523 0 q 29 34 58 0 z" fill="#7a1626"/>
+<path d="M 581 0 q 29 34 58 0 z" fill="#7a1626"/>
+<path d="M 639 0 q 29 34 58 0 z" fill="#7a1626"/>
+<path d="M 697 0 q 29 34 58 0 z" fill="#7a1626"/>
+<path d="M 755 0 q 29 34 58 0 z" fill="#7a1626"/>
+<text x="70" y="58" font-family="Georgia,serif" font-size="24" fill="#f3e5c3">Curva de tensão — O Farol de Vidro</text>
+<line x1="70" y1="350.0" x2="780" y2="350.0" stroke="#3a2f55" stroke-width="1"/>
+<text x="62 " y="354.0" font-family="Georgia,serif" font-size="13" fill="#b9a8d9" text-anchor="end">0,0</text>
+<line x1="70" y1="210.0" x2="780" y2="210.0" stroke="#3a2f55" stroke-width="1"/>
+<text x="62 " y="214.0" font-family="Georgia,serif" font-size="13" fill="#b9a8d9" text-anchor="end">0,5</text>
+<line x1="70" y1="70.0" x2="780" y2="70.0" stroke="#3a2f55" stroke-width="1"/>
+<text x="62 " y="74.0" font-family="Georgia,serif" font-size="13" fill="#b9a8d9" text-anchor="end">1,0</text>
+<polygon points="114.4,350.0 114.4,212.8 203.1,285.6 291.9,190.4 380.6,106.4 469.4,243.6 558.1,84.0 646.9,201.6 735.6,302.4 735.6,350.0" fill="#e8c877" opacity="0.16"/>
+<polyline points="114.4,212.8 203.1,285.6 291.9,190.4 380.6,106.4 469.4,243.6 558.1,84.0 646.9,201.6 735.6,302.4" fill="none" stroke="#e8c877" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="114.4" cy="212.8" r="7" fill="#f3e5c3" stroke="#7a1626" stroke-width="3"/>
+<text x="114.4" y="198.8" font-family="Georgia,serif" font-size="14" fill="#f3e5c3" text-anchor="middle">0,49</text>
+<text x="114.4" y="378" font-family="Georgia,serif" font-size="14" fill="#f3e5c3" text-anchor="middle">01 Aventura</text>
+<text x="114.4" y="398" font-family="Georgia,serif" font-size="12" fill="#b9a8d9" text-anchor="middle">112 bpm · 0:00</text>
+<circle cx="203.1" cy="285.6" r="7" fill="#f3e5c3" stroke="#7a1626" stroke-width="3"/>
+<text x="203.1" y="271.6" font-family="Georgia,serif" font-size="14" fill="#f3e5c3" text-anchor="middle">0,23</text>
+<text x="203.1" y="378" font-family="Georgia,serif" font-size="14" fill="#f3e5c3" text-anchor="middle">02 Ternura</text>
+<text x="203.1" y="398" font-family="Georgia,serif" font-size="12" fill="#b9a8d9" text-anchor="middle">66 bpm · 0:09</text>
+<circle cx="291.9" cy="190.4" r="7" fill="#f3e5c3" stroke="#7a1626" stroke-width="3"/>
+<text x="291.9" y="176.4" font-family="Georgia,serif" font-size="14" fill="#f3e5c3" text-anchor="middle">0,57</text>
+<text x="291.9" y="378" font-family="Georgia,serif" font-size="14" fill="#f3e5c3" text-anchor="middle">03 Mistério</text>
+<text x="291.9" y="398" font-family="Georgia,serif" font-size="12" fill="#b9a8d9" text-anchor="middle">79 bpm · 0:23</text>
+<circle cx="380.6" cy="106.4" r="7" fill="#f3e5c3" stroke="#7a1626" stroke-width="3"/>
+<text x="380.6" y="92.4" font-family="Georgia,serif" font-size="14" fill="#f3e5c3" text-anchor="middle">0,87</text>
+<text x="380.6" y="378" font-family="Georgia,serif" font-size="14" fill="#f3e5c3" text-anchor="middle">04 Tensão</text>
+<text x="380.6" y="398" font-family="Georgia,serif" font-size="12" fill="#b9a8d9" text-anchor="middle">122 bpm · 0:35</text>
+<circle cx="469.4" cy="243.6" r="7" fill="#f3e5c3" stroke="#7a1626" stroke-width="3"/>
+<text x="469.4" y="229.6" font-family="Georgia,serif" font-size="14" fill="#f3e5c3" text-anchor="middle">0,38</text>
+<text x="469.4" y="378" font-family="Georgia,serif" font-size="14" fill="#f3e5c3" text-anchor="middle">05 Tristeza</text>
+<text x="469.4" y="398" font-family="Georgia,serif" font-size="12" fill="#b9a8d9" text-anchor="middle">68 bpm · 0:43</text>
+<circle cx="558.1" cy="84.0" r="7" fill="#f3e5c3" stroke="#7a1626" stroke-width="3"/>
+<text x="558.1" y="70.0" font-family="Georgia,serif" font-size="14" fill="#f3e5c3" text-anchor="middle">0,95</text>
+<text x="558.1" y="378" font-family="Georgia,serif" font-size="14" fill="#f3e5c3" text-anchor="middle">06 Terror</text>
+<text x="558.1" y="398" font-family="Georgia,serif" font-size="12" fill="#b9a8d9" text-anchor="middle">45 bpm · 0:57</text>
+<circle cx="646.9" cy="201.6" r="7" fill="#f3e5c3" stroke="#7a1626" stroke-width="3"/>
+<text x="646.9" y="187.6" font-family="Georgia,serif" font-size="14" fill="#f3e5c3" text-anchor="middle">0,53</text>
+<text x="646.9" y="378" font-family="Georgia,serif" font-size="14" fill="#f3e5c3" text-anchor="middle">07 Triunfo</text>
+<text x="646.9" y="398" font-family="Georgia,serif" font-size="12" fill="#b9a8d9" text-anchor="middle">117 bpm · 1:19</text>
+<circle cx="735.6" cy="302.4" r="7" fill="#f3e5c3" stroke="#7a1626" stroke-width="3"/>
+<text x="735.6" y="288.4" font-family="Georgia,serif" font-size="14" fill="#f3e5c3" text-anchor="middle">0,17</text>
+<text x="735.6" y="378" font-family="Georgia,serif" font-size="14" fill="#f3e5c3" text-anchor="middle">08 Ternura</text>
+<text x="735.6" y="398" font-family="Georgia,serif" font-size="12" fill="#b9a8d9" text-anchor="middle">64 bpm · 1:27</text>
+<text x="70" y="438" font-family="Georgia,serif" font-size="13" fill="#b9a8d9">ARA 823 · Trilha Sonora — tensão por cena (clima + intensidade), trilha de 1:42 no total. Gerado pelo próprio código.</text>
+</svg>

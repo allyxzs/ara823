@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="28" fill="#141021"/>
+  <!-- cortina -->
+  <path d="M0 0 h240 v34 q-20 22 -40 0 q-20 22 -40 0 q-20 22 -40 0 q-20 22 -40 0 q-20 22 -40 0 q-20 22 -40 0 z" fill="#7a1626"/>
+  <rect y="52" width="240" height="5" fill="#c9a24d"/>
+  <!-- tela -->
+  <rect x="42" y="70" width="156" height="82" rx="6" fill="#efe6cf" stroke="#2a1f45" stroke-width="7"/>
+  <text x="120" y="106" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#241b33">O FAROL</text>
+  <text x="120" y="128" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#241b33">DE VIDRO</text>
+  <!-- fosso: piano -->
+  <rect x="26" y="186" width="118" height="34" rx="4" fill="#17100a"/>
+  <g fill="#fffdf4">
+    <rect x="30" y="190" width="13" height="26"/><rect x="45" y="190" width="13" height="26"/>
+    <rect x="60" y="190" width="13" height="26"/><rect x="75" y="190" width="13" height="26"/>
+    <rect x="90" y="190" width="13" height="26"/><rect x="105" y="190" width="13" height="26"/>
+    <rect x="120" y="190" width="13" height="26"/>
+  </g>
+  <g fill="#14100c">
+    <rect x="40" y="190" width="8" height="16"/><rect x="55" y="190" width="8" height="16"/>
+    <rect x="85" y="190" width="8" height="16"/><rect x="100" y="190" width="8" height="16"/>
+    <rect x="115" y="190" width="8" height="16"/>
+  </g>
+  <!-- maestro e batuta -->
+  <circle cx="186" cy="176" r="13" fill="#e8c39a"/>
+  <path d="M172 190 h28 l8 34 h-16 l-6 -18 l-6 18 h-16 z" fill="#0d0a18" stroke="#3a2f55"/>
+  <line x1="196" y1="196" x2="228" y2="168" stroke="#f3e5c3" stroke-width="3" stroke-linecap="round"/>
+  <!-- notas -->
+  <g fill="#e8c877" font-family="Georgia,serif" font-size="22">
+    <text x="150" y="186">♪</text>
+    <text x="34" y="176">♩</text>
+  </g>
+</svg>
