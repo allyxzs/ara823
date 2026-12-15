@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versões
+        run: |
+          rustc --version
+          cargo --version
+      - name: Testes
+        run: cargo test
+      - name: Compilar release e conferir o gráfico byte a byte
+        run: |
+          cargo build --release
+          chmod +x bin/ara823
+          ./bin/ara823 demo
+          ./bin/ara823 climas
+          ./bin/ara823 cues
+          ./bin/ara823 gerar --clima terror --cena "O porão do farol" --seed 828 --midi /tmp/cue-823.mid --wav /tmp/cue-823.wav
+          ./bin/ara823 grafico /tmp/grafico-823.svg
+          diff assets/grafico.svg /tmp/grafico-823.svg
